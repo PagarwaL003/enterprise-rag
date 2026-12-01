@@ -1,0 +1,518 @@
+{
+  "summary": {
+    "raw": {
+      "hit@1": 0.5,
+      "hit@5": 0.9285714285714286,
+      "rr": 0.6726190476190476
+    },
+    "concat": {
+      "hit@1": 0.5714285714285714,
+      "hit@5": 0.7857142857142857,
+      "rr": 0.6690476190476191
+    },
+    "rewrite": {
+      "hit@1": 0.5714285714285714,
+      "hit@5": 0.8571428571428571,
+      "rr": 0.6845238095238095
+    },
+    "oracle": {
+      "hit@1": 0.5,
+      "hit@5": 1.0,
+      "rr": 0.7202380952380952
+    },
+    "answer_accuracy": 0.5714285714285714,
+    "n": 14
+  },
+  "by_kind": {
+    "ellipsis": {
+      "raw": {
+        "hit@1": 0.5,
+        "hit@5": 0.9166666666666666,
+        "rr": 0.6736111111111112
+      },
+      "concat": {
+        "hit@1": 0.5833333333333334,
+        "hit@5": 0.8333333333333334,
+        "rr": 0.6972222222222223
+      },
+      "rewrite": {
+        "hit@1": 0.5833333333333334,
+        "hit@5": 0.8333333333333334,
+        "rr": 0.6875
+      },
+      "oracle": {
+        "hit@1": 0.5,
+        "hit@5": 1.0,
+        "rr": 0.7291666666666666
+      },
+      "answer_accuracy": 0.5833333333333334,
+      "n": 12
+    },
+    "topic_switch": {
+      "raw": {
+        "hit@1": 0.5,
+        "hit@5": 1.0,
+        "rr": 0.6666666666666666
+      },
+      "concat": {
+        "hit@1": 0.5,
+        "hit@5": 0.5,
+        "rr": 0.5
+      },
+      "rewrite": {
+        "hit@1": 0.5,
+        "hit@5": 1.0,
+        "rr": 0.6666666666666666
+      },
+      "oracle": {
+        "hit@1": 0.5,
+        "hit@5": 1.0,
+        "rr": 0.6666666666666666
+      },
+      "answer_accuracy": 0.5,
+      "n": 2
+    }
+  },
+  "rewrite_ms_p50": 1617.9590499959886,
+  "rows": [
+    {
+      "id": "c01",
+      "kind": "ellipsis",
+      "follow_up": "How far ahead do I have to tell my manager before taking a week of it?",
+      "rewritten": "How far ahead do I need to notify my manager before taking a week of PTO under the Flexible PTO policy?",
+      "rewrite_ms": 11154.92440003436,
+      "raw": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.3333333333333333
+      },
+      "concat": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "rewrite": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "oracle": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "answer": "You need to provide at least twice as many days' notice as your planned time off [2]. \n\nHere are the supporting details:\n\n* For a week of PTO, you would need to provide at least 14 days' notice [2].\n* This notice period can be adjusted based on the specific needs of your team and manager, but 14 days is the minimum recommended [2].\n* It's also recommended to share PTO plans 2-3 weeks in advance or more when possible [5].",
+      "answer_correct": true
+    },
+    {
+      "id": "c02",
+      "kind": "ellipsis",
+      "follow_up": "And do I have to change mine every few months?",
+      "rewritten": "Do I have to change my laptop every few months?",
+      "rewrite_ms": 1179.954000050202,
+      "raw": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "rr": 0.0
+      },
+      "concat": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "rewrite": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "rr": 0.0
+      },
+      "oracle": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "answer": "I couldn't find that in the documents you have access to.",
+      "answer_correct": false
+    },
+    {
+      "id": "c03",
+      "kind": "ellipsis",
+      "follow_up": "Once one is fixed, when do we make the details public?",
+      "rewritten": "When do we make the details of a fixed vulnerability public?",
+      "rewrite_ms": 1713.228699984029,
+      "raw": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.25
+      },
+      "concat": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.2
+      },
+      "rewrite": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.25
+      },
+      "oracle": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.25
+      },
+      "answer": "We make the details of a fixed vulnerability public when a fix is made directly in the canonical repository instead of the security mirror, and the vulnerability already has a public CVE or vendor advisory [2]. \n\nSupporting details:\n- The fix must be made solely by bumping a dependency to a version that already has a public CVE or vendor advisory [2].\n- The MR must clearly state that it is an intentional public dependency update, including a link to the public advisory [2].\n- The `~\"security-fix-in-public\"` label should be used to record that this dependency bump is intentionally being handled in public [2].\n- The security team monitors for unintended information disclosure via public MRs referencing confidential issues and will delete public branches and MRs that do not follow this process [4].",
+      "answer_correct": false
+    },
+    {
+      "id": "c04",
+      "kind": "ellipsis",
+      "follow_up": "Is there training on spotting these? When does it run and how long do I have to complete it?",
+      "rewritten": "Is there training on spotting phishing emails, when does it run, and how long do I have to complete it?",
+      "rewrite_ms": 1967.0747000491247,
+      "raw": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "concat": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "rr": 0.0
+      },
+      "rewrite": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "rr": 0.0
+      },
+      "oracle": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "answer": "There is training on spotting phishing emails, which is part of the Phishing Simulation Campaigns training module [1]. The training is designed to reinforce and provide real-world examples of detecting and reporting phishing [1]. The training modules are short and interactive, and are hosted by our phishing partner, ProofPoint [1].\n\nThe training is typically available soon after being received, and it is highly encouraged to complete it as soon as possible [1]. The training is designed to be completed within a week, and if not completed, a reminder will be sent from ProofPoint [1]. \n\nTo find out when the training runs, you can check the Phishing Program > Phishing Program > Questions and Answers [2], or contact the Security Governance team [2].",
+      "answer_correct": false
+    },
+    {
+      "id": "c05",
+      "kind": "ellipsis",
+      "follow_up": "What's the limit if the recipient is a U.S. government official instead?",
+      "rewritten": "What is the limit for sending a gift card to a U.S. government official?",
+      "rewrite_ms": 1808.9878999162465,
+      "raw": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "concat": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "rewrite": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "oracle": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "answer": "The limit for sending a gift card to a U.S. government official is $25 USD [1].",
+      "answer_correct": false
+    },
+    {
+      "id": "c06",
+      "kind": "ellipsis",
+      "follow_up": "And if they're from a foreign government ministry and I'm taking them to dinner?",
+      "rewritten": "If a foreign government ministry official is being taken to dinner, what is the combined gift and entertainment limit per official per calendar year?",
+      "rewrite_ms": 1867.3186999512836,
+      "raw": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "concat": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "rewrite": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "oracle": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "answer": "The combined gift and entertainment limit per foreign government official per calendar year is $80 USD (or the equivalent in local currency) [2].\n\nSupporting details:\n- The total value of gifts or entertainment provided to a foreign government official cannot exceed $80 USD (or the equivalent in local currency) per person per event, without pre-approval from GitLab's Ethics and Compliance team [2].\n- This limit applies without pre-approval, meaning no additional approval is required to exceed this amount, but pre-approval is still required for any amount above this limit [2].",
+      "answer_correct": true
+    },
+    {
+      "id": "c07",
+      "kind": "ellipsis",
+      "follow_up": "Do I even need to keep one for a $30 lunch? I'm in the US.",
+      "rewritten": "Do I need to keep receipts for a $30 lunch in the US?",
+      "rewrite_ms": 1400.0454999040812,
+      "raw": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "concat": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "rewrite": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "oracle": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "answer": "For a $30 lunch in the US, you do not need to keep a receipt [1]. According to the Global Travel and Expense Policy, US team members are required to only submit receipts for any expenses over $50 USD [1]. Since $30 is below the $50 threshold, you do not need to keep a receipt for this expense [1].",
+      "answer_correct": true
+    },
+    {
+      "id": "c08",
+      "kind": "ellipsis",
+      "follow_up": "Is there also an overall cap on my reimbursements per month?",
+      "rewritten": "Is there an overall cap on monthly reimbursements?",
+      "rewrite_ms": 1485.961199970916,
+      "raw": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "concat": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "rewrite": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "oracle": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "answer": "Yes, there is an overall cap on monthly reimbursements [1]. The maximum monthly limit to be reimbursed is $10K USD (or local currency equivalent) for most employees, but this limit may be increased for certain positions, such as Field Marketing, with a request for approval by the VP or higher in the Accounting Organization [1].",
+      "answer_correct": true
+    },
+    {
+      "id": "c09",
+      "kind": "ellipsis",
+      "follow_up": "And how many days ahead should I book the flights, domestic and international?",
+      "rewritten": "How many days ahead should I book domestic and international flights?",
+      "rewrite_ms": 1463.0793000105768,
+      "raw": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "concat": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "rewrite": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "oracle": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "answer": "You should book domestic flights at least 14 days in advance [1] and international flights at least 21 days in advance [1].\n\nAdditional details:\n- Booking too early may not always result in the best price, but it's worth trying [1].\n- Booking too late may result in higher fares [1].",
+      "answer_correct": true
+    },
+    {
+      "id": "c10",
+      "kind": "ellipsis",
+      "follow_up": "What about the 401(k)? What's the company match there?",
+      "rewritten": "What is the company match for the 401(k) plan?",
+      "rewrite_ms": 1361.4872000180185,
+      "raw": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "concat": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "rewrite": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "oracle": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "answer": "The company match for the 401(k) plan is 50% of contributions on the first 6% of earnings, up to $1,500 annually [1]. \n\nHere are the supporting details:\n* The match is applied to the first 6% of earnings [1].\n* The maximum annual match is $1,500 [1].",
+      "answer_correct": true
+    },
+    {
+      "id": "c11",
+      "kind": "ellipsis",
+      "follow_up": "And how much of it is paid if I have a baby instead?",
+      "rewritten": "How much of the paid leave is paid if I have a baby instead of being sick?",
+      "rewrite_ms": 1604.131200001575,
+      "raw": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "concat": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "rewrite": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "oracle": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "answer": "If you have a baby, you will receive 100% of your weekly wages through the GitLab Paid Parental Leave [4]. \n\nSupporting details:\n- This is in addition to any statutory benefit you may be eligible for [4].\n- You will not receive more than 100% of your wages with statutory leave and Parental Leave combined [4].\n- You may utilize GitLab's Flexible Paid Time Off policy with manager coordination after your Parental Leave [5].",
+      "answer_correct": false
+    },
+    {
+      "id": "c12",
+      "kind": "ellipsis",
+      "follow_up": "If it's urgent, how do I page the on-call engineer from Slack and how fast should they respond?",
+      "rewritten": "How do I page the on-call engineer from Slack and what is the expected response time?",
+      "rewrite_ms": 1517.5500999903306,
+      "raw": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "concat": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "rr": 0.16666666666666666
+      },
+      "rewrite": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "oracle": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.5
+      },
+      "answer": "To page the on-call engineer from Slack, you can use the `/security` slash command [3]. This command triggers SIRT's Escalation Workflow and sends a link to file a security incident using a Tines webform [3]. \n\nThe expected response time from the on-call engineer is typically within 15 minutes [3].",
+      "answer_correct": true
+    },
+    {
+      "id": "c13",
+      "kind": "topic_switch",
+      "follow_up": "Is there a way to anonymously report a concern about how a coworker or manager is treating me?",
+      "rewritten": "Is there a way to anonymously report a concern about how a coworker or manager is treating me?",
+      "rewrite_ms": 1640.2214000700042,
+      "raw": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.3333333333333333
+      },
+      "concat": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "rr": 0.0
+      },
+      "rewrite": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.3333333333333333
+      },
+      "oracle": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "rr": 0.3333333333333333
+      },
+      "answer": "Yes, there are ways to anonymously report concerns about how a coworker or manager is treating you. \n\nYou can use the anonymous ethics hotline provided by Ethico [5], which can be reached through the website or by phone at one of the listed numbers. Alternatively, you can also use the anonymous reporting hotline provided by Lighthouse Services [5], which can be reached through the website or by phone at one of the listed numbers. \n\nWhen reporting a concern, you can provide as much detail as possible, including dates, times, and names of individuals involved, and your anonymity will be protected to the extent possible by law [5].",
+      "answer_correct": true
+    },
+    {
+      "id": "c14",
+      "kind": "topic_switch",
+      "follow_up": "Who approves related-party transactions, and what dollar amount brings a transaction under the related-party policy?",
+      "rewritten": "Who approves related-party transactions, and what dollar amount triggers a related-party policy?",
+      "rewrite_ms": 1631.7868999904022,
+      "raw": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "concat": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "rewrite": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "oracle": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "rr": 1.0
+      },
+      "answer": "The Chief Legal Officer (CLO) approves related-party transactions, and the dollar amount that triggers a related-party policy is $120,000 [2].\n\nHere are the supporting details:\n\n* The CLO is responsible for determining the approvals required under the Related Party Transactions Policy [1].\n* The CLO will refer any Related Party Transaction to the Approval Authority for evaluation [1].\n* The Approval Authority will review transactions with a remaining term of more than six months and amounts payable to or receivable from the Company of more than $120,000 during the fiscal year [2].\n* The Approval Authority will also review quarterly reports from the finance team to determine if there are any Related Party Transactions that were not previously approved or ratified [2].",
+      "answer_correct": false
+    }
+  ],
+  "meta": {
+    "tag": "v1",
+    "suite": "conversations",
+    "n_items": 67,
+    "settings": {
+      "corpus_dir": ".\\data\\raw\\handbook\\content\\handbook",
+      "corpus_base_url": "https://handbook.gitlab.com/handbook/",
+      "access_policy_path": ".\\config\\access_policy.yaml",
+      "manifest_path": ".\\data\\manifest.json",
+      "qdrant_path": ".\\data\\qdrant",
+      "qdrant_url": null,
+      "collection": "handbook",
+      "dense_model": "BAAI/bge-small-en-v1.5",
+      "sparse_model": "Qdrant/bm25",
+      "rerank_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+      "chunk_max_words": 300,
+      "chunk_overlap_words": 50,
+      "chunk_min_words": 40,
+      "retrieval_mode": "hybrid",
+      "use_reranker": true,
+      "candidates_k": 15,
+      "rerank_top_n": 5,
+      "min_rerank_score": -7.0,
+      "rerank_margin": 5.0,
+      "ollama_url": "http://127.0.0.1:11434",
+      "llm_model": "llama3.2:3b",
+      "llm_temperature": 0.1,
+      "llm_num_ctx": 4096,
+      "llm_timeout_s": 300.0,
+      "conversation_max_turns": 20,
+      "conversation_ttl_s": 3600.0
+    }
+  }
+}

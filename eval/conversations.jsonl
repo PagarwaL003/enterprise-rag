@@ -1,0 +1,20 @@
+{"id": "c01", "user": "intern", "history_from": "pg-01", "follow_up": "How far ahead do I have to tell my manager before taking a week of it?", "target": "pg-02", "kind": "ellipsis"}
+{"id": "c02", "user": "alice", "history_from": "sec-02", "follow_up": "And do I have to change mine every few months?", "target": "sec-01", "kind": "ellipsis"}
+{"id": "c03", "user": "alice", "history_from": "sec-06", "follow_up": "Once one is fixed, when do we make the details public?", "target": "sec-07", "kind": "ellipsis"}
+{"id": "c04", "user": "alice", "history_from": "sec-08", "follow_up": "Is there training on spotting these? When does it run and how long do I have to complete it?", "target": "sec-09", "kind": "ellipsis"}
+{"id": "c05", "user": "bob", "history_from": "leg-03", "follow_up": "What's the limit if the recipient is a U.S. government official instead?", "target": "leg-01", "kind": "ellipsis"}
+{"id": "c06", "user": "bob", "history_from": "leg-01", "follow_up": "And if they're from a foreign government ministry and I'm taking them to dinner?", "target": "leg-02", "kind": "ellipsis"}
+{"id": "c07", "user": "bob", "history_from": "fin-04", "follow_up": "Do I even need to keep one for a $30 lunch? I'm in the US.", "target": "fin-02", "kind": "ellipsis"}
+{"id": "c08", "user": "dana", "history_from": "fin-07", "follow_up": "Is there also an overall cap on my reimbursements per month?", "target": "fin-08", "kind": "ellipsis"}
+{"id": "c09", "user": "bob", "history_from": "fin-01", "follow_up": "And how many days ahead should I book the flights, domestic and international?", "target": "fin-03", "kind": "ellipsis"}
+{"id": "c10", "user": "carol", "history_from": "tr-01", "follow_up": "What about the 401(k)? What's the company match there?", "target": "tr-02", "kind": "ellipsis"}
+{"id": "c11", "user": "intern", "history_from": "pg-03", "follow_up": "And how much of it is paid if I have a baby instead?", "target": "pg-04", "kind": "ellipsis"}
+{"id": "c12", "user": "alice", "history_from": "sec-08", "follow_up": "If it's urgent, how do I page the on-call engineer from Slack and how fast should they respond?", "target": "sec-10", "kind": "ellipsis"}
+{"id": "c13", "user": "intern", "history_from": "pg-01", "follow_up": "Is there a way to anonymously report a concern about how a coworker or manager is treating me?", "target": "pg-10", "kind": "topic_switch"}
+{"id": "c14", "user": "bob", "history_from": "fin-01", "follow_up": "Who approves related-party transactions, and what dollar amount brings a transaction under the related-party policy?", "target": "leg-04", "kind": "topic_switch"}
+{"id": "h01", "user": "bob", "history_from": "leg-01", "follow_up": "And for foreign ones?", "target": "leg-02", "kind": "hard_ellipsis"}
+{"id": "h02", "user": "alice", "history_from": "sec-06", "follow_up": "And when do we disclose them?", "target": "sec-07", "kind": "hard_ellipsis"}
+{"id": "h03", "user": "dana", "history_from": "fin-07", "follow_up": "Is that capped overall each month?", "target": "fin-08", "kind": "hard_ellipsis"}
+{"id": "h04", "user": "alice", "history_from": "sec-08", "follow_up": "What if it's urgent?", "target": "sec-10", "kind": "hard_ellipsis"}
+{"id": "h05", "user": "intern", "history_from": "pg-03", "follow_up": "And for a new baby?", "target": "pg-04", "kind": "hard_ellipsis"}
+{"id": "h06", "user": "carol", "history_from": "tr-01", "follow_up": "And the 401(k)?", "target": "tr-02", "kind": "hard_ellipsis"}

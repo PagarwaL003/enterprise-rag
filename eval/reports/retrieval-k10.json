@@ -1,0 +1,1021 @@
+{
+  "configs": {
+    "hybrid+rerank": {
+      "hit@1": 0.7884615384615384,
+      "hit@3": 0.9807692307692307,
+      "hit@5": 1.0,
+      "hit@10": 1.0,
+      "recall@5": 0.967948717948718,
+      "recall@10": 0.967948717948718,
+      "mrr": 0.8862179487179488,
+      "ndcg@10": 0.8974032671188207,
+      "latency_ms": 3347.137248076391,
+      "n": 52
+    }
+  },
+  "by_style": {
+    "hybrid+rerank": {
+      "keyword": {
+        "hit@1": 0.9333333333333333,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.9666666666666667,
+        "ndcg@10": 0.9753953169047639,
+        "latency_ms": 3324.565440005002,
+        "n": 15
+      },
+      "multi_hop": {
+        "hit@1": 0.9166666666666666,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.9583333333333334,
+        "ndcg@10": 0.9569881348860095,
+        "latency_ms": 3304.7104666669234,
+        "n": 12
+      },
+      "paraphrase": {
+        "hit@1": 0.64,
+        "hit@3": 0.96,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 0.9333333333333332,
+        "recall@10": 0.9333333333333332,
+        "mrr": 0.8033333333333332,
+        "ndcg@10": 0.8220073007190042,
+        "latency_ms": 3381.045187995769,
+        "n": 25
+      }
+    }
+  },
+  "per_item": {
+    "hybrid+rerank": [
+      {
+        "id": "pg-01",
+        "style": "keyword",
+        "ms": 4148.027399904095,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "people-group/time-off-and-absence/time-off-types.md",
+          "people-group/time-off-and-absence/time-away-philosophy.md",
+          "people-group/time-off-and-absence/leave-types.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-02",
+        "style": "paraphrase",
+        "ms": 3502.2919999901205,
+        "rr": 0.5,
+        "ndcg": 0.6934264036172708,
+        "top3": [
+          "people-group/time-off-and-absence/leave-types.md",
+          "people-group/time-off-and-absence/time-away-philosophy.md",
+          "people-group/time-off-and-absence/time-off-types.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-03",
+        "style": "multi_hop",
+        "ms": 3253.517400007695,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "people-group/time-off-and-absence/time-off-types.md",
+          "people-group/time-off-and-absence/leave-types.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-04",
+        "style": "paraphrase",
+        "ms": 3348.277600016445,
+        "rr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "top3": [
+          "people-group/time-off-and-absence/time-off-types.md",
+          "people-group/time-off-and-absence/leave-types.md",
+          "people-group/time-off-and-absence/time-away-philosophy.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-05",
+        "style": "paraphrase",
+        "ms": 3421.097100013867,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "people-group/relocation.md",
+          "people-group/visas.md",
+          "people-group/learning-and-development/growth-and-development/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-06",
+        "style": "multi_hop",
+        "ms": 3625.0218000495806,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "people-group/learning-and-development/growth-and-development/_index.md",
+          "people-group/learning-and-development/growth-and-development/tax.md",
+          "people-group/learning-and-development/career-development/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-07",
+        "style": "keyword",
+        "ms": 3322.9083000915125,
+        "rr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "top3": [
+          "people-group/time-off-and-absence/leave-types.md",
+          "people-group/time-off-and-absence/time-off-types.md",
+          "people-group/time-off-and-absence/time-away-philosophy.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-08",
+        "style": "paraphrase",
+        "ms": 3408.59620005358,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "people-group/promotions-transfers.md",
+          "people-group/talent-assessment.md",
+          "people-group/learning-and-development/elevate-programs/elevate/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-09",
+        "style": "paraphrase",
+        "ms": 3444.025499979034,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "people-group/acceptable-use-policy.md",
+          "people-group/time-off-and-absence/time-away-philosophy.md",
+          "people-group/anti-harassment.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-10",
+        "style": "paraphrase",
+        "ms": 3604.833099991083,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "top3": [
+          "people-group/anti-harassment.md",
+          "people-group/offboarding/_index.md",
+          "people-group/_index.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-11",
+        "style": "keyword",
+        "ms": 2112.444799975492,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "people-group/general-onboarding/onboarding-buddies.md",
+          "people-group/general-onboarding/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "pg-12",
+        "style": "multi_hop",
+        "ms": 1546.8319000210613,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "people-group/offboarding/offboarding_standards.md",
+          "people-group/offboarding/_index.md",
+          "people-group/offboarding/faq.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "fin-01",
+        "style": "keyword",
+        "ms": 1578.5649999743327,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "finance/expenses.md",
+          "finance/travel/sponsored.md",
+          "finance/accounts-payable/corp-credit-cards.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "fin-02",
+        "style": "paraphrase",
+        "ms": 1702.684300020337,
+        "rr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "top3": [
+          "finance/accounts-payable/corp-credit-cards.md",
+          "finance/expenses.md",
+          "finance/travel/sponsored.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "fin-03",
+        "style": "keyword",
+        "ms": 1509.041600045748,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "finance/expenses.md",
+          "finance/travel/sponsored.md",
+          "people-group/time-off-and-absence/time-away-philosophy.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "fin-04",
+        "style": "paraphrase",
+        "ms": 1567.7018999122083,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "top3": [
+          "finance/expenses.md",
+          "people-group/offboarding/faq.md",
+          "finance/accounting/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 0.5,
+        "recall@10": 0.5
+      },
+      {
+        "id": "fin-05",
+        "style": "keyword",
+        "ms": 1495.0145999900997,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "finance/procurement/_index.md",
+          "finance/accounts-payable/_index.md",
+          "finance/procurement/field-marketing-events.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "fin-06",
+        "style": "paraphrase",
+        "ms": 1662.9678999306634,
+        "rr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "top3": [
+          "finance/procurement/individual-use-software.md",
+          "finance/expenses.md",
+          "finance/accounting/_index.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "fin-07",
+        "style": "multi_hop",
+        "ms": 1642.7165999775752,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "finance/expenses.md",
+          "legal/esg/_index.md",
+          "people-group/general-onboarding/tanewki-tips.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "fin-08",
+        "style": "paraphrase",
+        "ms": 3560.5628000339493,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "finance/expenses.md",
+          "finance/accounting/_index.md",
+          "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-01",
+        "style": "keyword",
+        "ms": 3625.7670000195503,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "legal/policies/gifts-contributions.md",
+          "legal/anti-corruption-policy.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-02",
+        "style": "paraphrase",
+        "ms": 3903.8133999565616,
+        "rr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "top3": [
+          "finance/expenses.md",
+          "legal/policies/gifts-contributions.md",
+          "legal/anti-corruption-policy.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-03",
+        "style": "paraphrase",
+        "ms": 3902.891300036572,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "legal/policies/gifts-contributions.md",
+          "finance/expenses.md",
+          "finance/accounts-payable/corp-credit-cards.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-04",
+        "style": "multi_hop",
+        "ms": 4668.832600000314,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "legal/gitlab-related-party-transactions-policy.md",
+          "finance/accounting/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-05",
+        "style": "keyword",
+        "ms": 6252.309500006959,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "legal/materials-legal-review-process.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-06",
+        "style": "paraphrase",
+        "ms": 4164.774299948476,
+        "rr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "top3": [
+          "legal/conference-sweepstakes-rules.md",
+          "legal/process-for-a-conference-sweepstakes.md",
+          "legal/conference-sweepstakes-rules-french.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-07",
+        "style": "multi_hop",
+        "ms": 3822.276300052181,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "legal/philanthropy-policy.md",
+          "legal/esg/_index.md",
+          "legal/esg/esg-training.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-08",
+        "style": "paraphrase",
+        "ms": 3749.5137999067083,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "legal/corporate-communications.md",
+          "legal/safe-framework/index.md",
+          "legal/materials-legal-review-process.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-09",
+        "style": "keyword",
+        "ms": 4202.725899987854,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "legal/trade-compliance.md",
+          "legal/api-terms.md",
+          "legal/legacy/legacy-subscription-agreement-v5.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-10",
+        "style": "multi_hop",
+        "ms": 3771.0087000159547,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "legal/subscription-agreement/index.md",
+          "legal/legacy/legacy-subscription-agreement-v7.md",
+          "legal/legacy/legacy-subscription-agreement-v3.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "leg-11",
+        "style": "paraphrase",
+        "ms": 3581.1516999965534,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "legal/anti-corruption-policy.md",
+          "legal/partner-code-of-ethics.md",
+          "legal/anti-fraud-policy.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-01",
+        "style": "paraphrase",
+        "ms": 3585.0456000771374,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/policies_and_standards/password-standard.md",
+          "security/password-guidelines.md",
+          "security/security-observations-risk-management.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-02",
+        "style": "keyword",
+        "ms": 3762.140700011514,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/policies_and_standards/password-standard.md",
+          "security/policies_and_standards/security-logging-standard.md",
+          "security/security-assurance/security-compliance/access-reviews.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-03",
+        "style": "multi_hop",
+        "ms": 3810.729800025001,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/policies_and_standards/token-management-standard.md",
+          "security/product-security/security-platforms-architecture/product-security-engineering/runbooks/rotate-service-account-personal-access-tokens.md",
+          "security/security-assurance/governance/automation-library.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-04",
+        "style": "keyword",
+        "ms": 3729.5737999957055,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/policies_and_standards/security-logging-standard.md",
+          "security/security-and-technology-policies/audit-logging-policy.md",
+          "security/policies_and_standards/records-retention-deletion.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-05",
+        "style": "paraphrase",
+        "ms": 3561.262600007467,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/password-guidelines.md",
+          "security/corporate/systems/1password/setup/_index.md",
+          "security/corporate/systems/yubikey/2fa/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-06",
+        "style": "keyword",
+        "ms": 3877.580500091426,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/product-security/vulnerability-management/sla.md",
+          "security/product-security/vulnerability-management/infrastructure-vulnerability-procedure.md",
+          "security/security-observations-risk-management.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-07",
+        "style": "paraphrase",
+        "ms": 3347.2312999656424,
+        "rr": 0.25,
+        "ndcg": 0.20210734650054757,
+        "top3": [
+          "security/product-security/security-platforms-architecture/application-security/vulnerability-management.md",
+          "security/product-security/vulnerability-management/sla.md",
+          "security/product-security/psirt/runbooks/unintended-vuln-disclosure.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 0.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 0.3333333333333333,
+        "recall@10": 0.3333333333333333
+      },
+      {
+        "id": "sec-08",
+        "style": "paraphrase",
+        "ms": 3648.3788000186905,
+        "rr": 0.5,
+        "ndcg": 0.38685280723454163,
+        "top3": [
+          "security/security-operations/trustandsafety/faq.md",
+          "security/security-assurance/governance/phishing.md",
+          "people-group/general-onboarding/onboarding-buddies.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 0.5,
+        "recall@10": 0.5
+      },
+      {
+        "id": "sec-09",
+        "style": "multi_hop",
+        "ms": 3397.220699931495,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/security-assurance/governance/sec-awareness-training.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-10",
+        "style": "multi_hop",
+        "ms": 3461.753499926999,
+        "rr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "top3": [
+          "security/security-operations/secops-oncall.md",
+          "security/security-operations/sirt/engaging-security-on-call.md",
+          "security/security-operations/sirt/sec-incident-response.md"
+        ],
+        "hit@1": 0.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-11",
+        "style": "paraphrase",
+        "ms": 3968.4456000104547,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/policies_and_standards/data-classification-standard.md",
+          "legal/privacy/employee-privacy-policy.md",
+          "people-group/people-ops-tech-analytics/people-analytics/data-guide.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-12",
+        "style": "paraphrase",
+        "ms": 3793.1255999719724,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/corporate/systems/yubikey/purchasing/_index.md",
+          "security/corporate/systems/yubikey/2fa/_index.md",
+          "people-group/offboarding/faq.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "sec-13",
+        "style": "paraphrase",
+        "ms": 3665.5052000423893,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "security/security-assurance/security-risk/third-party-risk-management.md",
+          "security/product-security/security-platforms-architecture/application-security/secure-code-review/security-review-flow.md",
+          "security/product-security/security-platforms-architecture/application-security/appsec-reviews.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "tr-01",
+        "style": "paraphrase",
+        "ms": 3292.5382000394166,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "total-rewards/stock-options.md",
+          "people-group/time-off-and-absence/leave-types.md",
+          "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "tr-02",
+        "style": "keyword",
+        "ms": 3427.5866000680253,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
+          "people-group/offboarding/faq.md",
+          "people-group/employment-solutions.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "tr-03",
+        "style": "multi_hop",
+        "ms": 3376.967899966985,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "total-rewards/incentives.md",
+          "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+          "total-rewards/compensation/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "tr-04",
+        "style": "paraphrase",
+        "ms": 3559.460400021635,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "total-rewards/benefits/modern-health.md",
+          "total-rewards/benefits/general-and-entity-benefits/_index.md",
+          "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "eng-01",
+        "style": "keyword",
+        "ms": 3384.973399923183,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "engineering/recognition.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "eng-02",
+        "style": "multi_hop",
+        "ms": 3279.648400028236,
+        "rr": 1.0,
+        "ndcg": 0.8529278650606567,
+        "top3": [
+          "engineering/_index.md",
+          "security/product-security/security-platforms-architecture/application-security/appsec-operations/appsec-ops-index.md",
+          "security/product-security/security-platforms-architecture/application-security/_index.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "eng-03",
+        "style": "paraphrase",
+        "ms": 3579.9534999532625,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "engineering/_index.md",
+          "security/corporate/systems/sentinelone/_index.md",
+          "security/product-security/vulnerability-management/sla-exceptions.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "id": "eng-04",
+        "style": "keyword",
+        "ms": 3439.822499989532,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "top3": [
+          "engineering/cto-leadership-team.md",
+          "engineering/recognition.md",
+          "people-group/employment-branding/people-communications.md"
+        ],
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      }
+    ]
+  },
+  "acl": {
+    "denied_questions": 8,
+    "leaks": []
+  },
+  "meta": {
+    "tag": "k10",
+    "suite": "retrieval",
+    "n_items": 67,
+    "settings": {
+      "corpus_dir": ".\\data\\raw\\handbook\\content\\handbook",
+      "corpus_base_url": "https://handbook.gitlab.com/handbook/",
+      "access_policy_path": ".\\config\\access_policy.yaml",
+      "manifest_path": ".\\data\\manifest.json",
+      "qdrant_path": ".\\data\\qdrant",
+      "qdrant_url": null,
+      "collection": "handbook",
+      "dense_model": "BAAI/bge-small-en-v1.5",
+      "sparse_model": "Qdrant/bm25",
+      "rerank_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+      "chunk_max_words": 300,
+      "chunk_overlap_words": 50,
+      "chunk_min_words": 40,
+      "retrieval_mode": "hybrid",
+      "use_reranker": true,
+      "candidates_k": 10,
+      "rerank_top_n": 5,
+      "min_rerank_score": -4.0,
+      "rerank_margin": 2.5,
+      "ollama_url": "http://127.0.0.1:11434",
+      "llm_model": "llama3.2:3b",
+      "llm_temperature": 0.1,
+      "llm_num_ctx": 4096,
+      "llm_timeout_s": 300.0
+    }
+  }
+}

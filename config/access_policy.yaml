@@ -1,0 +1,31 @@
+# Document-level access control.
+# Each handbook department (top-level folder) is readable by a set of groups.
+# At query time a user only retrieves chunks whose `acl` overlaps their groups -
+# enforced as a filter INSIDE the vector search, never after it.
+
+default_groups: [all-employees]
+
+departments:
+  people-group:   { groups: [all-employees] }                    # open to everyone
+  engineering:    { groups: [engineering, security, executives] }
+  security:       { groups: [security, engineering, executives] }
+  finance:        { groups: [finance, executives] }
+  legal:          { groups: [legal, finance, executives] }
+  total-rewards:  { groups: [people-ops, executives] }            # compensation = sensitive
+
+# DEMO users only. In production, identity comes from SSO (OIDC/SAML) and groups
+# from the IdP; tokens would never live in a config file.
+users:
+  alice:  { groups: [all-employees, engineering], token: demo-alice-token }
+  bob:    { groups: [all-employees, finance],     token: demo-bob-token }
+  carol:  { groups: [all-employees, people-ops],  token: demo-carol-token }
+  dana:   { groups: [all-employees, executives],  token: demo-dana-token }
+  intern: { groups: [all-employees],              token: demo-intern-token }
+
+# SSO: names of groups in the identity provider -> groups above. JWT groups that are
+# neither listed here nor used in an ACL are ignored.
+idp_group_map:
+  gitlab-team-members: all-employees
+  finance-team: finance
+  people-operations: people-ops
+  e-group: executives

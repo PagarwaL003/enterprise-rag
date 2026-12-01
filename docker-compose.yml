@@ -1,0 +1,94 @@
+# Full stack: API + Qdrant (server mode) + Redis + Ollama (GPU), optional Jaeger tracing.
+#
+#   docker compose up -d                              # qdrant, redis, ollama (+ model pull), api
+#   docker compose --profile ingest run --rm ingest   # index ./data/raw/handbook into Qdrant
+#   docker compose --profile tracing up -d            # + Jaeger UI on http://localhost:16686
+#
+# Already running Ollama on the host? Skip the container (a 4 GB GPU can't hold two copies):
+#   RAG_OLLAMA_URL=http://host.docker.internal:11434 docker compose up -d api
+
+x-rag-env: &rag-env
+  RAG_QDRANT_URL: http://qdrant:6333
+  RAG_REDIS_URL: redis://redis:6379/0
+  RAG_OLLAMA_URL: ${RAG_OLLAMA_URL:-http://ollama:11434}
+  RAG_OTEL_ENDPOINT: ${RAG_OTEL_ENDPOINT:-}
+
+services:
+  api:
+    build: .
+    image: enterprise-rag:latest
+    environment: *rag-env
+    env_file: [{ path: .env, required: false }]    # RAG_JWT_*, RAG_AUTH_DEMO_TOKENS=false, ...
+    ports: ["127.0.0.1:${RAG_PORT:-8000}:8000"]    # put a TLS-terminating proxy in front for real use
+    volumes: [ragdata:/app/data]                   # manifest (cache versioning) + audit log
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    depends_on:
+      qdrant: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    restart: unless-stopped
+
+  ingest:
+    image: enterprise-rag:latest
+    profiles: [ingest]
+    command: ["python", "scripts/ingest.py"]
+    environment: *rag-env
+    volumes:
+      - ragdata:/app/data
+      - ./data/raw:/app/data/raw:ro                # the handbook checkout (see README)
+    depends_on:
+      qdrant: { condition: service_healthy }
+
+  qdrant:
+    image: qdrant/qdrant:v1.15.4
+    volumes: [qdrant:/qdrant/storage]
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "256mb", "--maxmemory-policy", "volatile-lru"]
+    volumes: [redis:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:0.12.3
+    volumes: [ollama:/root/.ollama]
+    environment:
+      OLLAMA_KEEP_ALIVE: 24h                       # keep the model in VRAM between questions
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      retries: 20
+    restart: unless-stopped
+
+  ollama-pull:                                     # one-shot: download the model into the volume
+    image: ollama/ollama:0.12.3
+    environment: { OLLAMA_HOST: "ollama:11434" }
+    entrypoint: ["ollama", "pull", "llama3.2:3b"]
+    depends_on:
+      ollama: { condition: service_healthy }
+    restart: "no"
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.62.0
+    profiles: [tracing]
+    environment: { COLLECTOR_OTLP_ENABLED: "true" }
+    ports: ["127.0.0.1:16686:16686"]               # UI; the API sends OTLP to jaeger:4318
+    restart: unless-stopped
+
+volumes:
+  ragdata:
+  qdrant:
+  redis:
+  ollama:

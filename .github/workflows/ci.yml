@@ -1,0 +1,76 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 3 * * 1"          # weekly quality run on the real corpus
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: lint + unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: pytest -m "not slow" -q    # fakes for LLM/Redis/Qdrant: no models, no GPU, ~10 s
+
+  docker:
+    name: build image
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          tags: enterprise-rag:ci
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - run: docker compose config --quiet
+
+  retrieval-quality:
+    # Real corpus + real models (CPU). Fails the run if retrieval quality regresses.
+    # Answer quality needs the LLM on a GPU, so it stays a manual eval (scripts/evaluate.py answers).
+    name: retrieval eval gate
+    if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'run-eval')
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      HANDBOOK_REF: main         # pin to a commit SHA for fully reproducible numbers
+      RAG_MODEL_CACHE_DIR: /home/runner/.cache/fastembed
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e ".[dev]"
+      - uses: actions/cache@v4
+        with:
+          path: /home/runner/.cache/fastembed
+          key: fastembed-${{ hashFiles('src/enterprise_rag/config.py') }}
+      - name: Fetch handbook subset
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse --branch "$HANDBOOK_REF" \
+            https://gitlab.com/gitlab-com/content-sites/handbook.git data/raw/handbook
+          git -C data/raw/handbook sparse-checkout set content/handbook/people-group content/handbook/finance \
+            content/handbook/security content/handbook/engineering/infrastructure content/handbook/total-rewards \
+            content/handbook/legal
+      - run: python scripts/ingest.py
+      - run: pytest -m slow -q
+      # exits non-zero if Hit@5 < 0.95 or if ANY access-denied question retrieves a restricted page
+      - run: python scripts/evaluate.py retrieval --configs hybrid+rerank --tag ci --fail-under hit@5=0.95

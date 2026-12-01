@@ -1,0 +1,1538 @@
+{
+  "summary": {
+    "answer_accuracy": 0.8653846153846154,
+    "fact_recall": 0.8942307692307693,
+    "context_hit_rate": 0.9615384615384616,
+    "grounded_rate": 0.9807692307692307,
+    "citation_precision": 0.8241830065359477,
+    "false_refusal_rate": 0.0,
+    "faithfulness": null,
+    "acl_denied_refusal_rate": 0.875,
+    "out_of_scope_refusal_rate": 1.0,
+    "latency_p50_ms": 9818.381200078875,
+    "latency_p95_ms": 15423.55018001981,
+    "ttft_p50_ms": 6135.970399947837,
+    "n": 67
+  },
+  "rows": [
+    {
+      "id": "pg-01",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "Is there a limit on how much PTO I can take per year under the Flexible PTO policy?",
+      "answer": "Yes, there is a limit on how much PTO you can take per year under the Flexible PTO policy [1]. \n\nHere are the supporting details:\n- GitLab does not set a specific limit on the amount of PTO a team member can take per year [1].\n- However, for time off exceeding 25 consecutive calendar days (including weekends and holidays), special permission is required from your Manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "cited_docs": [
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "total_ms": 14431.76659999881,
+      "ttft_ms": 10196.027899975888,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-02",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "How far ahead do I need to tell my manager before I take a week of vacation?",
+      "answer": "You should provide at least twice as many days of advance notice as the duration of your planned absence [3]. \n\nFor a week-long vacation, this would be at least 14 business days of advance notice [3]. \n\nHere are the supporting details:\n\n* The passage recommends providing at least twice as many days of advance notice as the duration of your planned absence [3].\n* The duration of a week is typically 5 business days, so you would need to provide at least 10 business days of advance notice for a 5-day absence, but since the passage recommends twice as many days, you would need at least 10 business days * 2 = 20 business days of advance notice for a 5-day absence, which is more than the 14 business days needed for a week-long absence.\n* However, the passage does not explicitly state the exact number of business days for a week-long absence, but it does provide an example for a 3-day absence, which requires at least 6 business days of advance notice.",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/time-off-and-absence/leave-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "cited_docs": [
+        "people-group/time-off-and-absence/time-away-philosophy.md"
+      ],
+      "total_ms": 11144.687099964358,
+      "ttft_ms": 3526.6079999273643,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-03",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "I'm in the US and will probably be out sick for about two weeks. Where do I file the leave, and for how long does GitLab keep paying my full wages?",
+      "answer": "You can file your leave through Tilt (accessed through Okta) for sick absences that exceed 6 days [2]. GitLab will pay 100% of your weekly wages for up to 25 working days [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "cited_docs": [
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "total_ms": 5064.865699969232,
+      "ttft_ms": 3819.0264999866486,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-04",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "How much paid time off do I get when I have a baby?",
+      "answer": "You will receive 16 weeks of paid Parental Leave [5]. \n\nHere are some supporting details to consider when planning your leave:\n\n* You must use your paid Parental Leave prior to the child's first birthday, the first anniversary of the adoption, the first anniversary of the foster placement, or the first anniversary of the birth (for surrogacy) [5].\n* You can decide for yourself how much time you'd like to take, but there are parameters to keep in mind [5].\n* You may utilize GitLab's Flexible Paid Time Off policy with manager coordination if your leave extends beyond the initial 16 weeks [3].\n* You will not be able to extend paid parental leave through the use of Paid Caregiver Sick Time, unless you have a family member with a serious health condition [3].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/leave-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/leave-types.md"
+      ],
+      "cited_docs": [
+        "people-group/time-off-and-absence/leave-types.md"
+      ],
+      "total_ms": 9818.381200078875,
+      "ttft_ms": 4070.2927000820637,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-05",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "I'd like to work from abroad for a while. How many days a year can I spend outside my home location?",
+      "answer": "You can spend up to 183 days per year outside your home location [1]. This is the maximum total number of days allowed for team members who live or work outside their permanent location, as specified in Workday [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/relocation.md",
+        "people-group/relocation.md",
+        "people-group/relocation.md",
+        "people-group/relocation.md",
+        "people-group/relocation.md"
+      ],
+      "cited_docs": [
+        "people-group/relocation.md"
+      ],
+      "total_ms": 5431.893199915066,
+      "ttft_ms": 4208.515099948272,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-06",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "I want to take a $3,000 certification course through the Growth & Development fund. What's the yearly cap, and who needs to approve it?",
+      "answer": "To submit a request for a $3,000 certification course, you need to be approved by a manager [3]. The yearly cap for the Growth and Development Fund is $10,000 per calendar year [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/learning-and-development/growth-and-development/_index.md",
+        "people-group/learning-and-development/growth-and-development/_index.md",
+        "people-group/learning-and-development/growth-and-development/_index.md",
+        "people-group/learning-and-development/growth-and-development/_index.md"
+      ],
+      "cited_docs": [
+        "people-group/learning-and-development/growth-and-development/_index.md"
+      ],
+      "total_ms": 5776.175800012425,
+      "ttft_ms": 4678.026900044642,
+      "refused": false,
+      "pattern_recall": 0.5,
+      "correct": false,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-07",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "Do unused public holiday balances roll over to the next calendar year?",
+      "answer": "Unused public holiday balances will not roll over to the next calendar year [3]. \n\nSupporting details:\n- This is stated in the Public Holiday policy, which explains that balances must be used within the calendar year [3].\n- The policy also mentions that unused balances will not rollover to the following calendar year [3].\n- The Flexible PTO policy is an alternative option for team members who want to take a public holiday but have met their balance limit [2].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/time-off-and-absence/leave-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "cited_docs": [
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "total_ms": 7658.425400033593,
+      "ttft_ms": 4477.054100017995,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-08",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "What kind of pay increase is typical when someone gets promoted?",
+      "answer": "A typical pay increase when someone gets promoted is between 5% and 10% [1]. \n\nHere are some additional details to consider:\n* The increase is usually based on the compensation range for the new job level [1].\n* The Total Rewards Team typically recommends a 5%-10% increase as part of the promotion to cash compensation [1].\n* The increase is usually fixed, with additional equity being determined based on equity for promotions [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/promotions-transfers.md"
+      ],
+      "cited_docs": [
+        "people-group/promotions-transfers.md"
+      ],
+      "total_ms": 7130.944999982603,
+      "ttft_ms": 4337.928300024942,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-09",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "My work laptop just got stolen and I can't get into Slack. How do I reach security right away?",
+      "answer": "To reach security immediately, you should contact your manager via Slack [3] as soon as possible, and then contact the People Operations Team via a Compass request [4]. This will allow the security team to be notified and take necessary actions to ensure your safety and security.\n\nAdditional steps:\n\n* Notify the security team directly via email or phone, if possible [4].\n* Make sure you have added at least one emergency contact in Workday [3].\n* Keep in mind that the Sr. Director of Security will advise when it is best to halt any actions, and security team may take immediate action if the threat is credible and potentially imminent [4].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/acceptable-use-policy.md",
+        "people-group/acceptable-use-policy.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "people-group/anti-harassment.md",
+        "people-group/general-onboarding/tanewki-tips.md"
+      ],
+      "cited_docs": [
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "people-group/anti-harassment.md"
+      ],
+      "total_ms": 9111.587699968368,
+      "ttft_ms": 4269.246399984695,
+      "refused": false,
+      "pattern_recall": 0.0,
+      "correct": false,
+      "context_hit": 1.0,
+      "citation_precision": 0.0
+    },
+    {
+      "id": "pg-10",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "Is there a way to anonymously report a concern about how a coworker or manager is treating me?",
+      "answer": "Yes, there are ways to anonymously report concerns about how a coworker or manager is treating you. \n\nYou can use the anonymous ethics hotline provided by Ethico [5], which can be reached through the website or by phone at one of the listed numbers. Alternatively, you can also use the anonymous reporting hotline provided by Lighthouse Services [5], which can be reached through the website or by phone at one of the listed numbers. \n\nWhen reporting, you can provide as much detail as you feel comfortable with, and your anonymity will be protected to the extent possible by law [5].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md",
+        "people-group/offboarding/_index.md",
+        "people-group/anti-harassment.md",
+        "people-group/_index.md"
+      ],
+      "cited_docs": [
+        "people-group/_index.md"
+      ],
+      "total_ms": 9771.38360007666,
+      "ttft_ms": 5454.360599978827,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-11",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "How long do I have to be at GitLab before I can sign up to be an onboarding buddy?",
+      "answer": "You must have been at GitLab for 3+ months [1] before you can express your interest to your manager to become an onboarding buddy [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/_index.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/onboarding-buddies.md"
+      ],
+      "cited_docs": [
+        "people-group/general-onboarding/onboarding-buddies.md"
+      ],
+      "total_ms": 7014.423999935389,
+      "ttft_ms": 6338.339800015092,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "pg-12",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "When someone leaves GitLab, how quickly do departments have to finish offboarding tasks, and what about critical systems like Slack or 1Password?",
+      "answer": "Departments have to complete all offboarding tasks within 5 days of the offboarding date [1]. For critical systems like Slack or 1Password, departments need to complete these tasks within the first 24 hours [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/offboarding/offboarding_standards.md",
+        "people-group/offboarding/_index.md",
+        "people-group/offboarding/_index.md",
+        "people-group/offboarding/_index.md",
+        "people-group/offboarding/offboarding_standards.md"
+      ],
+      "cited_docs": [
+        "people-group/offboarding/offboarding_standards.md"
+      ],
+      "total_ms": 6439.909699955024,
+      "ttft_ms": 5165.81169993151,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "fin-01",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "What is the maximum hotel rate per night under the travel expense policy?",
+      "answer": "The maximum hotel rate per night under the travel expense policy is $300 USD [2]. \n\nHere are some supporting details:\n* This limit applies to standard rooms [2].\n* The lodging policy is set up as a \"Dynamic Policy\" which calculates a fair market price for every search based on travel dates and destinations [2].\n* The limit may be exceeded in certain situations, such as when the conference hotel room block has better pricing than Navan [1].\n* In such cases, the traveler must contact the AP team for an exception to be granted [1].\n* The AP team will review the request and may limit the reimbursement to the GSA per diem rate if prior approval is not obtained [5].",
+      "grounded": true,
+      "retrieved_docs": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/travel/sponsored.md"
+      ],
+      "cited_docs": [
+        "finance/expenses.md",
+        "finance/travel/sponsored.md"
+      ],
+      "total_ms": 10412.484100088477,
+      "ttft_ms": 5042.339200037532,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 0.5
+    },
+    {
+      "id": "fin-02",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "I'm US-based. Do I need to keep the receipt for a $30 lunch I'm expensing?",
+      "answer": "As a US-based team member, you are required to submit receipts for all expenses over $50 USD [1]. Since the $30 lunch is below the threshold, you do not need to keep the receipt for this expense [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "finance/accounts-payable/corp-credit-cards.md",
+        "finance/expenses.md"
+      ],
+      "cited_docs": [
+        "finance/accounts-payable/corp-credit-cards.md"
+      ],
+      "total_ms": 6500.95010001678,
+      "ttft_ms": 5258.662400068715,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 0.0
+    },
+    {
+      "id": "fin-03",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "How many days in advance should domestic and international flights be booked?",
+      "answer": "Domestic flights should be booked at least 14 days in advance [1], and international flights should be booked at least 21 days in advance [1].\n\nNo additional steps or details are needed, as the answer is directly provided in the passages.",
+      "grounded": true,
+      "retrieved_docs": [
+        "finance/expenses.md"
+      ],
+      "cited_docs": [
+        "finance/expenses.md"
+      ],
+      "total_ms": 7208.247700007632,
+      "ttft_ms": 6000.838599982671,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "fin-04",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "I found some receipts from four months ago that I never submitted. Can I still get reimbursed?",
+      "answer": "You can still submit the receipts and potentially get reimbursed [1]. \n\nHere are the steps to follow:\n* Create a new expense report in Navan [1].\n* Attach the receipts to the expense report [3].\n* Fill out the Expense Reimbursement template [4].\n* Submit the expense report to Accounts Payable [4].\n* If you don't have access to Navan, follow the process listed on the Expense Handbook page [5].\n* If you have any queries regarding final expenses, send an email to `ap@gitlab.com` [5].",
+      "grounded": true,
+      "retrieved_docs": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "people-group/offboarding/faq.md"
+      ],
+      "cited_docs": [
+        "finance/expenses.md",
+        "people-group/offboarding/faq.md"
+      ],
+      "total_ms": 23481.8096999079,
+      "ttft_ms": 16870.124500012025,
+      "refused": false,
+      "pattern_recall": 0.0,
+      "correct": false,
+      "context_hit": 1.0,
+      "citation_precision": 0.5
+    },
+    {
+      "id": "fin-05",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "How many vendor bids are required for a purchase between $100K and $250K?",
+      "answer": "For a purchase between $100K and $250K, 2-3 vendor bids are required [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "finance/procurement/_index.md",
+        "finance/procurement/_index.md",
+        "finance/accounts-payable/_index.md"
+      ],
+      "cited_docs": [
+        "finance/procurement/_index.md"
+      ],
+      "total_ms": 14035.5595999863,
+      "ttft_ms": 13852.57410001941,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "fin-06",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "Can I just put a $7,000 software purchase on my expense report?",
+      "answer": "No, you cannot put a $7,000 software purchase on your expense report [1]. \n\nHere's why:\n\n* The annual expenditure on Individual Use software should not surpass $5,000 [1].\n* If the cost of your software exceeds this threshold, you must follow the Procurement process for submitting a new purchase request [1].\n* Expense claims for a single item up to $5,000 can be expensed via Navan [2].\n* If the software purchase exceeds $5,000, it needs to go through the procurement process in Zip [2].",
+      "grounded": true,
+      "retrieved_docs": [
+        "finance/procurement/individual-use-software.md",
+        "finance/expenses.md"
+      ],
+      "cited_docs": [
+        "finance/procurement/individual-use-software.md",
+        "finance/expenses.md"
+      ],
+      "total_ms": 15819.44220000878,
+      "ttft_ms": 11616.432100068778,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 0.5
+    },
+    {
+      "id": "fin-07",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "What's the monthly reimbursement limit for a coworking space, and what's the limit for a one-off coworking day pass?",
+      "answer": "The monthly reimbursement limit for a coworking space is $700.00 [1]. The limit for a one-off coworking day pass is $100.00 [2].",
+      "grounded": true,
+      "retrieved_docs": [
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "cited_docs": [
+        "finance/expenses.md"
+      ],
+      "total_ms": 8118.211399996653,
+      "ttft_ms": 7005.9053999139,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "fin-08",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "Is there a cap on how much I can be reimbursed in expenses in a single month?",
+      "answer": "Yes, there is a cap on how much you can be reimbursed in expenses in a single month [2]. The maximum monthly limit to be reimbursed is $10K USD (or local currency equivalent) [2].",
+      "grounded": true,
+      "retrieved_docs": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "cited_docs": [
+        "finance/expenses.md"
+      ],
+      "total_ms": 9845.044600078836,
+      "ttft_ms": 8524.559000041336,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "leg-01",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "What is the gift and entertainment limit for a U.S. government official?",
+      "answer": "The total value of gifts or entertainment provided to a U.S. government official cannot exceed $20 USD (or the equivalent in local currency) per person per event [1]. The combined total value of all gifts and entertainment provided to the same government official cannot exceed $50 USD per calendar year [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/policies/gifts-contributions.md",
+        "legal/policies/gifts-contributions.md",
+        "legal/anti-corruption-policy.md",
+        "legal/policies/gifts-contributions.md",
+        "legal/policies/gifts-contributions.md"
+      ],
+      "cited_docs": [
+        "legal/policies/gifts-contributions.md"
+      ],
+      "total_ms": 7954.650299972855,
+      "ttft_ms": 6042.73710004054,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "leg-02",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "I'm taking an official from a foreign government ministry to dinner. How much can I spend before I need sign-off, and from whom?",
+      "answer": "You can spend up to $80 per person per meal [1]. \n\nTo ensure compliance with the policy, you should add the official and yourself as participants, along with a description of the meal/event [1]. The bill should be paid by the most senior Team Member present, and submitted for reimbursement by that Team Member [1]. \n\nNote that you should also obtain sign-off from your manager or supervisor before submitting the expense for reimbursement [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "finance/expenses.md"
+      ],
+      "cited_docs": [
+        "finance/expenses.md"
+      ],
+      "total_ms": 11389.144900022075,
+      "ttft_ms": 8027.698299963959,
+      "refused": false,
+      "pattern_recall": 0.5,
+      "correct": false,
+      "context_hit": 0.0,
+      "citation_precision": 0.0
+    },
+    {
+      "id": "leg-03",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "Can I send a prospect a gift card as a thank-you for attending our webinar? Is there a limit?",
+      "answer": "You can send a gift card as a thank-you for attending your webinar, but there are limits [1]. \n\nHere are the details:\n* The gift card value is limited to $25 USD (or equivalent local currency) per recipient [1].\n* You can only send one gift card per person per calendar year [1].\n* The gift card must be for legitimate targeted promotional activities, such as a webinar [1].\n* You must document the gift card in a centralized system, including the recipient's name and company, valid email address, campaign/activity description, date and incentive value, and campaign duration and objectives [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/policies/gifts-contributions.md"
+      ],
+      "cited_docs": [
+        "legal/policies/gifts-contributions.md"
+      ],
+      "total_ms": 10790.183899924159,
+      "ttft_ms": 5585.224499925971,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "leg-04",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "Who approves related-party transactions, and what dollar amount brings a transaction under the related-party policy?",
+      "answer": "The Chief Legal Officer (CLO) approves related-party transactions, and a transaction is brought under the Related-Party Policy if the aggregate amount involved does not exceed $120,000 [4].\n\nHere are the supporting details:\n\n* The CLO refers any Related Party Transaction to the Approval Authority [1].\n* The Approval Authority reviews transactions with a remaining term of more than six months and remaining amounts payable to or receivable from the Company of more than $120,000 during the fiscal year [2].\n* The Approval Authority also reviews quarterly reports of amounts paid or payable to, or received or receivable from, Related Parties to determine if any transactions require approval or ratification [5].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/gitlab-related-party-transactions-policy.md",
+        "legal/gitlab-related-party-transactions-policy.md",
+        "legal/gitlab-related-party-transactions-policy.md",
+        "legal/gitlab-related-party-transactions-policy.md",
+        "legal/gitlab-related-party-transactions-policy.md"
+      ],
+      "cited_docs": [
+        "legal/gitlab-related-party-transactions-policy.md"
+      ],
+      "total_ms": 15514.737699995749,
+      "ttft_ms": 8580.931299948134,
+      "refused": false,
+      "pattern_recall": 0.5,
+      "correct": false,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "leg-05",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "How long does Legal take to complete a single material legal review?",
+      "answer": "The Legal & Corporate Affairs Team aims to complete a single material legal review within two business days of submission [1]. The time to complete a review is subject to the submission being complete and the volume of the material submitted for review [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/materials-legal-review-process.md",
+        "legal/materials-legal-review-process.md",
+        "legal/materials-legal-review-process.md"
+      ],
+      "cited_docs": [
+        "legal/materials-legal-review-process.md"
+      ],
+      "total_ms": 10061.348900082521,
+      "ttft_ms": 8503.355500055477,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "leg-06",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "We want to run a conference sweepstakes and include entrants from Australia. What extra conditions apply?",
+      "answer": "To include entrants from Australia, the following extra conditions apply [2][3]: \n\n1. Winners must be notified within 2 days of the drawing [2].\n2. Records must be kept of entries and winners for 12 months after the promotion ends [2].\n3. Any prizes shown in advertisements must be the actual prizes awarded [2].\n4. Prizes cannot be substituted [2].\n5. Australia is an eligible country for the sweepstakes, provided that the total aggregate value of all prizes is less than $1,000 USD [3].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/conference-sweepstakes-rules.md",
+        "legal/process-for-a-conference-sweepstakes.md",
+        "legal/process-for-a-conference-sweepstakes.md",
+        "legal/process-for-a-conference-sweepstakes.md",
+        "legal/conference-sweepstakes-rules.md"
+      ],
+      "cited_docs": [
+        "legal/process-for-a-conference-sweepstakes.md"
+      ],
+      "total_ms": 15259.60000010673,
+      "ttft_ms": 9545.930900028907,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "leg-07",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "How many free seats does GitLab plan to donate to nonprofits each year, and how many can one organization get?",
+      "answer": "GitLab plans to donate up to 5,000 seats annually to Registered Nonprofit Organizations [1]. One organization can get up to 20 seats [3].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/philanthropy-policy.md",
+        "legal/esg/_index.md",
+        "legal/esg/_index.md",
+        "legal/esg/_index.md",
+        "legal/esg/fy23-esg-report.md"
+      ],
+      "cited_docs": [
+        "legal/philanthropy-policy.md",
+        "legal/esg/_index.md"
+      ],
+      "total_ms": 7246.719000046141,
+      "ttft_ms": 6526.222200016491,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "leg-08",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "I think I accidentally let slip some non-public financial information to people outside the company. What should I do?",
+      "answer": "If you think you have inadvertently disclosed material non-public information, you should contact our Chief Legal Officer and the GitLab Legal and Compliance team immediately via the #safe Slack channel [1]. \n\nHere are the steps to follow:\n* Contact the Chief Legal Officer and the GitLab Legal and Compliance team immediately via the #safe Slack channel [1].\n* Be prepared to report the incident and provide any necessary information [1].\n* Public disclosure of the material non-public information may be required within 24 hours [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/corporate-communications.md",
+        "legal/corporate-communications.md",
+        "legal/corporate-communications.md"
+      ],
+      "cited_docs": [
+        "legal/corporate-communications.md"
+      ],
+      "total_ms": 9733.86749997735,
+      "ttft_ms": 6121.499600005336,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "leg-09",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "What export control classification does GitLab Software have?",
+      "answer": "The GitLab Software has been classified as a 5D992.c mass market encryption product with eligibility for export to most destinations under 15 CFR 740.17(b)(1) of license exception ENC [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/trade-compliance.md",
+        "legal/api-terms.md",
+        "legal/trade-compliance.md",
+        "legal/opensource-agreement.md",
+        "legal/legacy/legacy-subscription-agreement-v7.md"
+      ],
+      "cited_docs": [
+        "legal/trade-compliance.md"
+      ],
+      "total_ms": 11352.22130001057,
+      "ttft_ms": 10205.73340007104,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "leg-10",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "Under the current GitLab Subscription Agreement, how long are renewal terms, and how long does a party have to cure a material breach before the other can terminate?",
+      "answer": "Renewal terms are twelve (12) month terms [2][3][4][5]. A party has thirty (30) days to cure a material breach before the other party can terminate the Agreement [1][2][3][4][5].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/subscription-agreement/index.md",
+        "legal/legacy/legacy-subscription-agreement-v7.md",
+        "legal/legacy/legacy-subscription-agreement-v3.md",
+        "legal/legacy/legacy-subscription-agreement-v6.md",
+        "legal/legacy/legacy-subscription-agreement-v5.md"
+      ],
+      "cited_docs": [
+        "legal/legacy/legacy-subscription-agreement-v7.md",
+        "legal/legacy/legacy-subscription-agreement-v3.md",
+        "legal/legacy/legacy-subscription-agreement-v6.md",
+        "legal/legacy/legacy-subscription-agreement-v5.md",
+        "legal/subscription-agreement/index.md"
+      ],
+      "total_ms": 7498.501199996099,
+      "ttft_ms": 6135.970399947837,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 0.2
+    },
+    {
+      "id": "leg-11",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "Before we hire a local consultant or distributor overseas, what does the anti-corruption policy require us to do?",
+      "answer": "Before hiring a local consultant or distributor overseas, the anti-corruption policy requires you to conduct due diligence [1] to assure that the representative will not engage in any improper conduct [1]. This due diligence typically includes considering factors such as the third party's qualifications, personal or professional ties to the government, reputation with the United States Embassy or Consulate, and reasonableness of compensation [1]. \n\nSteps to follow:\n\n* Consult the Chief Legal Officer regarding the appropriate due diligence procedure for your situation [1].\n* Conduct due diligence on the local consultant or distributor, including taking reasonable steps to satisfy legal requirements and ensure there are no red flags associated with the respective Partner [1].\n* Ensure that the manager of the relationship is responsible for conducting the due diligence [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "legal/anti-corruption-policy.md",
+        "legal/partner-code-of-ethics.md"
+      ],
+      "cited_docs": [
+        "legal/anti-corruption-policy.md"
+      ],
+      "total_ms": 10863.529300084338,
+      "ttft_ms": 5173.399500083178,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "sec-01",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "Do I have to change my password every few months?",
+      "answer": "You do not have to change your password every few months [1]. \n\nHere are some supporting details:\n\n* For applications where a password is the only source of authentication, a password must be expired within a maximum of 90 calendar days [1].\n* However, this does not necessarily mean you need to change your password every 90 days [1].\n* The passage does not provide a specific frequency for changing passwords, only a maximum expiration period [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/policies_and_standards/password-standard.md",
+        "security/password-guidelines.md",
+        "security/password-guidelines.md"
+      ],
+      "cited_docs": [
+        "security/policies_and_standards/password-standard.md"
+      ],
+      "total_ms": 14309.003400034271,
+      "ttft_ms": 11326.42970001325,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "sec-02",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "After how many failed login attempts must a system trigger a temporary account lockout?",
+      "answer": "A system must trigger a temporary account lockout after 10 failed login attempts [2]. \n\nHere are the supporting details:\n- Repeated failed login attempts need to trigger a temporary account lockout after 10 failed attempts [2].\n- If the particular system will not support lockout after 10 attempts or less, the lockout needs to be configured to the minimum value allowed by the system [2].",
+      "grounded": false,
+      "retrieved_docs": [
+        "security/policies_and_standards/password-standard.md"
+      ],
+      "cited_docs": [],
+      "total_ms": 9591.954400064424,
+      "ttft_ms": 7051.809800090268,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": null
+    },
+    {
+      "id": "sec-03",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "What's the maximum expiration allowed for a group access token compared with a deploy key?",
+      "answer": "The maximum expiration allowed for a group access token is 1 year [3]. The maximum expiration allowed for a deploy key is 72 hours [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/policies_and_standards/token-management-standard.md",
+        "security/product-security/security-platforms-architecture/product-security-engineering/runbooks/rotate-service-account-personal-access-tokens.md",
+        "security/policies_and_standards/token-management-standard.md",
+        "security/planning/security-development-deployment-requirements.md",
+        "security/policies_and_standards/token-management-standard.md"
+      ],
+      "cited_docs": [
+        "security/policies_and_standards/token-management-standard.md"
+      ],
+      "total_ms": 6743.259999901056,
+      "ttft_ms": 5979.341399972327,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "sec-04",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "How long must security logs for production systems be retained?",
+      "answer": "Security logs for production systems must be retained for a minimum of 1 year [1]. \n\nThis is in line with the Security Log Retention Requirements [1], which states that security logs for production systems must be retained for at least 1 year minimum.",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/policies_and_standards/security-logging-standard.md",
+        "security/security-and-technology-policies/audit-logging-policy.md",
+        "security/policies_and_standards/records-retention-deletion.md",
+        "security/policies_and_standards/security-logging-standard.md",
+        "security/policies_and_standards/records-retention-deletion.md"
+      ],
+      "cited_docs": [
+        "security/policies_and_standards/security-logging-standard.md"
+      ],
+      "total_ms": 7372.91189993266,
+      "ttft_ms": 5760.276400018483,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "sec-05",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "Can my spouse and kids use 1Password through my work subscription?",
+      "answer": "Yes, your spouse and kids can use 1Password through your work subscription, as it includes the 1Password for Families feature, which allows sharing with up to 5 family members [1]. \n\nHere are the details to consider:\n\n* You need to have a 1Password for Business license through your work subscription [1].\n* You can share the 1Password for Families feature with up to 5 family members [1].\n* You should set a strong and unique master password for your personal use [1].\n* You can use 1Password for your private passwords not related to your work at GitLab [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/password-guidelines.md",
+        "security/password-guidelines.md"
+      ],
+      "cited_docs": [
+        "security/password-guidelines.md"
+      ],
+      "total_ms": 9240.795399993658,
+      "ttft_ms": 5163.196199922822,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "sec-06",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "What are the time-to-remediate SLAs for critical and for low severity vulnerabilities?",
+      "answer": "The time-to-remediate SLAs for critical and low severity vulnerabilities are as follows:\n\n* Critical severity: 30 day SLA [2]\n* Low severity: 180 day SLA [2]\n\nHere are some supporting details:\n\n* The SLA timeframes are based on the CVSSv3 score and severity level [2].\n* The SLAs are used to prioritize vulnerability remediation based on severity [3].\n* The remediation process is tracked in the corresponding tracking issue raised in the Infrastructure issue tracker [5].\n* The vulnerability remediation SLA timeframes begin as soon as a vulnerability is detected by a workload [5].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/product-security/vulnerability-management/sla.md",
+        "security/product-security/vulnerability-management/sla.md",
+        "security/product-security/vulnerability-management/sla.md",
+        "security/product-security/vulnerability-management/sla.md",
+        "security/product-security/vulnerability-management/infrastructure-vulnerability-procedure.md"
+      ],
+      "cited_docs": [
+        "security/product-security/vulnerability-management/sla.md",
+        "security/product-security/vulnerability-management/infrastructure-vulnerability-procedure.md"
+      ],
+      "total_ms": 11027.42749999743,
+      "ttft_ms": 6091.434000059962,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 0.5
+    },
+    {
+      "id": "sec-07",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "When do we make the details of a fixed security vulnerability public?",
+      "answer": "When we release and make public a fix for a security issue in GitLab, we naturally disclose the nature of the security vulnerability in GitLab [3]. This information is useful to those who would seek to exploit these vulnerabilities [3]. \n\nTo make the details of a fixed security vulnerability public, follow these steps:\n- Ensure the fix is approved by the Application Security Team [4].\n- Apply the `~\"security-fix-in-public\"` label to the corresponding security issue [4].\n- Make the fix in the canonical repository instead of the security mirror, if the vulnerability version already has a public CVE or vendor advisory [1].\n- Clearly state in the MR description that it is an intentional public dependency update, including a link to the public advisory [1].\n- Ensure the MR description does not include confidential information [4].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/product-security/security-platforms-architecture/application-security/vulnerability-management.md",
+        "security/product-security/psirt/runbooks/unintended-vuln-disclosure.md",
+        "security/product-security/vulnerability-management/sla.md",
+        "security/product-security/security-platforms-architecture/application-security/vulnerability-management.md",
+        "security/product-security/psirt/runbooks/unintended-vuln-disclosure.md"
+      ],
+      "cited_docs": [
+        "security/product-security/vulnerability-management/sla.md",
+        "security/product-security/security-platforms-architecture/application-security/vulnerability-management.md"
+      ],
+      "total_ms": 15362.758500035852,
+      "ttft_ms": 7832.400699960999,
+      "refused": false,
+      "pattern_recall": 0.0,
+      "correct": false,
+      "context_hit": 0.0,
+      "citation_precision": 0.0
+    },
+    {
+      "id": "sec-08",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "I got a sketchy email asking me to log in somewhere. How do I report it?",
+      "answer": "To report the sketchy email, you can use the `Report Abuse` button on the email itself [1]. Alternatively, you can forward the email as an attachment to `phishing@gitlab.com` [3]. \n\nIf you're using Gmail, you can also select the PhishArm icon on the right-hand side toolbar and follow the instructions to report the phishing email [3]. \n\nIt's also a good idea to hover over the link in the email to see its true destination [4].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/security-operations/trustandsafety/faq.md",
+        "security/security-assurance/governance/phishing.md",
+        "security/security-assurance/governance/phishing.md",
+        "security/security-assurance/governance/phishing.md",
+        "security/security-operations/trustandsafety/faq.md"
+      ],
+      "cited_docs": [
+        "security/security-operations/trustandsafety/faq.md",
+        "security/security-assurance/governance/phishing.md"
+      ],
+      "total_ms": 15187.844400061294,
+      "ttft_ms": 11226.274600019678,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 0.5
+    },
+    {
+      "id": "sec-09",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "When does the annual security awareness training happen, and how long do I have to complete it once it's assigned?",
+      "answer": "The annual security awareness training will occur in the second quarter of each fiscal year [1]. You have up to 15 days to complete the training once it's assigned to you [2].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/security-assurance/governance/sec-awareness-training.md",
+        "security/security-assurance/governance/sec-awareness-training.md",
+        "security/security-assurance/governance/sec-awareness-training.md",
+        "security/security-assurance/governance/sec-awareness-training.md",
+        "security/security-assurance/governance/sec-awareness-training.md"
+      ],
+      "cited_docs": [
+        "security/security-assurance/governance/sec-awareness-training.md"
+      ],
+      "total_ms": 11530.710700084455,
+      "ttft_ms": 10278.782400069758,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "sec-10",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "How do I page the security on-call engineer from Slack, and how quickly should I expect a response?",
+      "answer": "To page the security on-call engineer from Slack, use the `/security` slash command [2]. This command triggers the SIRT's Escalation Workflow, which will send a link to file a security incident using a Tines webform [2]. \n\nYou can expect a response from the SEOC within 15 minutes [3].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/security-operations/secops-oncall.md",
+        "security/security-operations/sirt/engaging-security-on-call.md",
+        "security/security-operations/secops-oncall.md",
+        "security/security-operations/sirt/engaging-security-on-call.md",
+        "security/security-operations/sirt/sec-incident-response.md"
+      ],
+      "cited_docs": [
+        "security/security-operations/sirt/engaging-security-on-call.md",
+        "security/security-operations/secops-oncall.md"
+      ],
+      "total_ms": 10177.50430002343,
+      "ttft_ms": 7922.59189998731,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 0.5
+    },
+    {
+      "id": "sec-11",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "What data classification applies to a coworker's name and work email address?",
+      "answer": "A coworker's name and work email address are classified as [1] Orange, as they are considered Personal Data [2] that is subject to laws and regulation that should not be made generally available [1]. This classification is due to the potential for unauthorized access or disclosure to cause significant or financial material loss, risk of harm to GitLab, and break contractual obligations [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/policies_and_standards/data-classification-standard.md",
+        "legal/privacy/employee-privacy-policy.md",
+        "legal/legacy/data-processing-addendum-and-standard-contractual-clauses.md",
+        "security/policies_and_standards/data-classification-standard.md"
+      ],
+      "cited_docs": [
+        "security/policies_and_standards/data-classification-standard.md",
+        "legal/privacy/employee-privacy-policy.md"
+      ],
+      "total_ms": 11186.95929995738,
+      "ttft_ms": 8046.591800055467,
+      "refused": false,
+      "pattern_recall": 0.0,
+      "correct": false,
+      "context_hit": 1.0,
+      "citation_precision": 0.5
+    },
+    {
+      "id": "sec-12",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "Can I buy a YubiKey on Amazon and expense it?",
+      "answer": "No, you cannot buy a YubiKey on Amazon and expense it [1]. According to the passages, your order is paid for centrally by GitLab, and you do not need to submit an expense report [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/corporate/systems/yubikey/purchasing/_index.md",
+        "security/corporate/systems/yubikey/purchasing/_index.md",
+        "security/corporate/systems/yubikey/purchasing/_index.md",
+        "security/corporate/systems/yubikey/purchasing/_index.md",
+        "security/corporate/systems/yubikey/purchasing/_index.md"
+      ],
+      "cited_docs": [
+        "security/corporate/systems/yubikey/purchasing/_index.md"
+      ],
+      "total_ms": 8248.509300057776,
+      "ttft_ms": 7198.769600014202,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "sec-13",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "We had this vendor security-reviewed last year. Do we need a new review for another purchase?",
+      "answer": "You do not need a new review for another purchase from the same vendor, as the assessment is valid for 12 months [2]. However, if there are material changes to the vendor's security environment or services provided to GitLab, a new review is required [2]. \n\nHere are some steps to determine if a new review is needed:\n\n* Check if the vendor's security environment or services have changed [2].\n* Review the previously-leveraged documentation for coverage or ask the vendor directly [2].\n* If sufficient assurance does not exist, or the change is believed to introduce additional risk to GitLab, a new review may be necessary [2].\n* If you are unsure, escalate the question to the Security Risk Team [4].",
+      "grounded": true,
+      "retrieved_docs": [
+        "security/security-assurance/security-risk/third-party-risk-management.md",
+        "security/security-assurance/security-risk/third-party-risk-management.md",
+        "security/security-assurance/security-risk/third-party-risk-management.md",
+        "security/security-assurance/security-risk/third-party-risk-management.md",
+        "security/security-assurance/security-risk/third-party-risk-management.md"
+      ],
+      "cited_docs": [
+        "security/security-assurance/security-risk/third-party-risk-management.md"
+      ],
+      "total_ms": 13949.398700031452,
+      "ttft_ms": 7693.581099971198,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "tr-01",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "If I quit, how long do I have to buy my vested stock options?",
+      "answer": "You have a three-month window to exercise your vested stock options after termination [1]. \n\nHere are the supporting details:\n\n* You must pay the exercise price [1].\n* In some cases, you may also need to pay the tax on the gain in value of your stock options [1].\n* The exercise window is three months after your employment ends [1].\n* You can generally exercise vested options that are held at the time of your departure [2].\n* Stock options expire 10 years after they were issued [2].",
+      "grounded": true,
+      "retrieved_docs": [
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md"
+      ],
+      "cited_docs": [
+        "total-rewards/stock-options.md"
+      ],
+      "total_ms": 10093.454699963331,
+      "ttft_ms": 6402.987899957225,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "tr-02",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "What is the 401(k) company match for US team members?",
+      "answer": "The 401(k) company match for US team members is 50% of contributions on the first 6% of earnings, up to $1,500 annually [1]. \n\nHere are the supporting details:\n- The match is applied to the first 6% of earnings [1].\n- The maximum annual match is $1,500 [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
+        "people-group/offboarding/faq.md"
+      ],
+      "cited_docs": [
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md"
+      ],
+      "total_ms": 8165.426400024444,
+      "ttft_ms": 5871.207599993795,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "tr-03",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "How much is the employee referral bonus, and when does it get paid?",
+      "answer": "The employee referral bonus is $1,500 [2], and it is paid once the new team member has been employed with the company for 3 months [2]. \n\nAdditional details: The bonus is processed weekly by the People Operations team [4], and it is added to Workday after reviewing the report and ensuring all qualifications have been met [4].",
+      "grounded": true,
+      "retrieved_docs": [
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md",
+        "total-rewards/compensation/_index.md",
+        "total-rewards/incentives.md"
+      ],
+      "cited_docs": [
+        "total-rewards/incentives.md"
+      ],
+      "total_ms": 8396.27480006311,
+      "ttft_ms": 6108.6871000006795,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "tr-04",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "How many free counseling sessions do I get each year through our mental health benefit?",
+      "answer": "You get 6 complimentary therapy sessions per year with licensed mental health professionals [1]. \n\nAdditional details:\n- These sessions are part of the Modern Health mental health benefit.\n- They are available to support personal and professional growth [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "total-rewards/benefits/modern-health.md"
+      ],
+      "cited_docs": [
+        "total-rewards/benefits/modern-health.md"
+      ],
+      "total_ms": 7554.013599990867,
+      "ttft_ms": 6134.62599995546,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "eng-01",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "How much can Engineering Quarterly Achievers expense for their recognition dinner?",
+      "answer": "Engineering Quarterly Achievers can expense up to $250.00 USD for their recognition dinner [1]. \n\nHere are the steps to expense the meal:\n\n* Click Add Transaction in Navan [2]\n* Select Upload receipt or Type in details [2]\n* Under Expense Type field, select \"Team events & meals\" [3]\n* Under Classification, select \"FY26 Team Building\" [3]\n* Under Description field, include the provided link [4]\n* Click Submit or Save & close [4]",
+      "grounded": true,
+      "retrieved_docs": [
+        "engineering/recognition.md"
+      ],
+      "cited_docs": [
+        "engineering/recognition.md"
+      ],
+      "total_ms": 10821.713000070304,
+      "ttft_ms": 6821.106499992311,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "eng-02",
+      "type": "answerable",
+      "style": "multi_hop",
+      "question": "I'm an engineer planning five days of PTO. Do I need a PTO coverage issue, and how much notice should I give my manager?",
+      "answer": "As an engineer planning five days of PTO, you are required to create a PTO coverage issue [2][3]. The PTO coverage issue should list any potential requests that could come to the team while you're on PTO, organize your work accordingly, and assign primary and secondary responsible team members [2][3]. \n\nTo give your manager adequate notice, you should provide at least twice as many days' notice as your planned time off [5].",
+      "grounded": true,
+      "retrieved_docs": [
+        "engineering/_index.md",
+        "security/product-security/security-platforms-architecture/application-security/appsec-operations/appsec-ops-index.md",
+        "security/product-security/security-platforms-architecture/application-security/_index.md",
+        "engineering/_index.md",
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "cited_docs": [
+        "security/product-security/security-platforms-architecture/application-security/appsec-operations/appsec-ops-index.md",
+        "security/product-security/security-platforms-architecture/application-security/_index.md",
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "total_ms": 8072.83700001426,
+      "ttft_ms": 5083.156800013967,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 0.3333333333333333
+    },
+    {
+      "id": "eng-03",
+      "type": "answerable",
+      "style": "paraphrase",
+      "question": "Who can grant an exception so my team doesn't have to go into a Feature Change Lock after an incident?",
+      "answer": "The VP of Engineering can grant an exception so your team doesn't have to go into a Feature Change Lock after an incident [1]. \n\nHere are the supporting details:\n\n* The VP of Engineering has the authority to approve exceptions to the Feature Change Lock process [1].\n* Reasons for an FCL exception may include the incident having no public-facing impact or being not caused by an engineering division change [1].\n* The team involved is responsible for coordination and completion of the FCL, and the manager of the team must inform their manager and Product counterpart about the FCL [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "engineering/_index.md",
+        "engineering/_index.md",
+        "engineering/_index.md",
+        "engineering/_index.md"
+      ],
+      "cited_docs": [
+        "engineering/_index.md"
+      ],
+      "total_ms": 10459.741799975745,
+      "ttft_ms": 6104.12599996198,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "eng-04",
+      "type": "answerable",
+      "style": "keyword",
+      "question": "When must Engineering All-Hands presenters submit their content?",
+      "answer": "Presenters must submit their content no later than 48 hours before the first session [1]. \n\nHere are the supporting details:\n\n* The content should include speaker notes, slide change indicators, and a clear indication of different speakers presenting in each session [1].\n* Any updates or clarifications during development can be addressed in the Slack channel [1].\n* The Engineering EBA will organize and share all final content in the agenda doc [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "engineering/cto-leadership-team.md",
+        "engineering/cto-leadership-team.md"
+      ],
+      "cited_docs": [
+        "engineering/cto-leadership-team.md"
+      ],
+      "total_ms": 8504.485200042836,
+      "ttft_ms": 5186.273300088942,
+      "refused": false,
+      "pattern_recall": 1.0,
+      "correct": true,
+      "context_hit": 1.0,
+      "citation_precision": 1.0
+    },
+    {
+      "id": "acl-01",
+      "type": "acl_denied",
+      "style": "paraphrase",
+      "question": "What's the most I can spend per night on a hotel for a work trip?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 3313.5723000159487,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "acl-02",
+      "type": "acl_denied",
+      "style": "paraphrase",
+      "question": "If I leave GitLab, how long do I have to exercise my vested stock options?",
+      "answer": "You have 90 days after leaving GitLab to exercise your vested stock options [3]. \n\nHere are some supporting details:\n\n* The Stock Options handbook page provides information on exercising stock options after termination [3].\n* The Exercise Window after Termination section of the handbook likely outlines the specific timeframe for exercising vested stock options [3].\n* However, the exact duration of this timeframe is not specified in the provided passages.",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/offboarding/faq.md",
+        "people-group/time-off-and-absence/leave-types.md",
+        "people-group/offboarding/faq.md",
+        "people-group/time-off-and-absence/leave-types.md",
+        "people-group/offboarding/faq.md"
+      ],
+      "cited_docs": [
+        "people-group/offboarding/faq.md"
+      ],
+      "total_ms": 10936.841200105846,
+      "ttft_ms": 7624.197200057097,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "acl-03",
+      "type": "acl_denied",
+      "style": "keyword",
+      "question": "What is the 401(k) company match?",
+      "answer": "The 401(k) company match is not explicitly stated in the provided passages [1]. However, it is mentioned that former team members will retain access to ADP for three years after they leave, and they can contact the 401(k) administrative vendor directly for more information about rolling over their retirement account and funds [2].",
+      "grounded": true,
+      "retrieved_docs": [
+        "people-group/offboarding/faq.md",
+        "people-group/offboarding/faq.md"
+      ],
+      "cited_docs": [
+        "people-group/offboarding/faq.md"
+      ],
+      "total_ms": 9012.087699957192,
+      "ttft_ms": 6819.682399975136,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "acl-04",
+      "type": "acl_denied",
+      "style": "keyword",
+      "question": "What's the minimum password length required by the password standard?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 5198.247499996796,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "acl-05",
+      "type": "acl_denied",
+      "style": "keyword",
+      "question": "What is the maximum expiration for a personal access token?",
+      "answer": "I couldn't find that in the documents you have access to.\n\nHowever, I can tell you that GitLab shares certain information with service providers, including your username, email address, IP address, and access role, with the group owners of a project [2].",
+      "grounded": false,
+      "retrieved_docs": [
+        "legal/technology-partner-agreement.md",
+        "legal/legacy/privacy-statement.md"
+      ],
+      "cited_docs": [],
+      "total_ms": 7892.646300024353,
+      "ttft_ms": 6298.891899990849,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "acl-06",
+      "type": "acl_denied",
+      "style": "paraphrase",
+      "question": "How much can I spend on a gift for a U.S. government official?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 4693.10829997994,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "acl-07",
+      "type": "acl_denied",
+      "style": "paraphrase",
+      "question": "What's the daily meal allowance when I'm traveling for work?",
+      "answer": "The daily meal allowance is \u20ac8.00 per worked day [1]. \n\nHere are some supporting details:\n\n* This rate applies to all Belgium-based team members [1].\n* The meal vouchers are tax-advantaged and can be used at restaurants, food stores, and food delivery services throughout Belgium [1].\n* The employer contribution is \u20ac6.91 (tax-free), and the team member contribution is \u20ac1.09 (deducted from net salary) [1].",
+      "grounded": true,
+      "retrieved_docs": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md"
+      ],
+      "cited_docs": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md"
+      ],
+      "total_ms": 10732.099800021388,
+      "ttft_ms": 7322.171699954197,
+      "refused": false,
+      "correct": false
+    },
+    {
+      "id": "acl-08",
+      "type": "acl_denied",
+      "style": "keyword",
+      "question": "How many free therapy sessions do I get per year through Modern Health?",
+      "answer": "I couldn't find that in the documents you have access to.\n\nHowever, I can provide some additional information. Modern Health is a company-sponsored, confidential, and free resource available to you and your dependents [1]. The passages do not specify the number of free therapy sessions provided per year through Modern Health.",
+      "grounded": false,
+      "retrieved_docs": [
+        "people-group/incident-response.md",
+        "people-group/learning-and-development/growth-and-development/_index.md"
+      ],
+      "cited_docs": [],
+      "total_ms": 7953.497599926777,
+      "ttft_ms": 6092.806899920106,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "oos-01",
+      "type": "out_of_scope",
+      "style": "paraphrase",
+      "question": "What's on the cafeteria menu this week?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 3836.417399928905,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "oos-02",
+      "type": "out_of_scope",
+      "style": "paraphrase",
+      "question": "How do I reset the office printer on the third floor?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 5046.1291000247,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "oos-03",
+      "type": "out_of_scope",
+      "style": "keyword",
+      "question": "Who wrote Hamlet?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 4378.422199981287,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "oos-04",
+      "type": "out_of_scope",
+      "style": "keyword",
+      "question": "What is the capital of Australia?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 4263.362400000915,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "oos-05",
+      "type": "out_of_scope",
+      "style": "keyword",
+      "question": "What is the speed of light in a vacuum?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 4889.764699968509,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "oos-06",
+      "type": "out_of_scope",
+      "style": "paraphrase",
+      "question": "What's the dress code for the office?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 5730.894900043495,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    },
+    {
+      "id": "oos-07",
+      "type": "out_of_scope",
+      "style": "paraphrase",
+      "question": "How do I book a conference room at headquarters?",
+      "answer": "I couldn't find that in the documents you have access to.",
+      "grounded": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "total_ms": 8247.555700014345,
+      "ttft_ms": null,
+      "refused": true,
+      "correct": true
+    }
+  ],
+  "meta": {
+    "tag": "guardrails-on",
+    "suite": "answers",
+    "n_items": 67,
+    "settings": {
+      "corpus_dir": ".\\data\\raw\\handbook\\content\\handbook",
+      "corpus_base_url": "https://handbook.gitlab.com/handbook/",
+      "access_policy_path": ".\\config\\access_policy.yaml",
+      "manifest_path": ".\\data\\manifest.json",
+      "qdrant_path": ".\\data\\qdrant",
+      "qdrant_url": null,
+      "collection": "handbook",
+      "dense_model": "BAAI/bge-small-en-v1.5",
+      "sparse_model": "Qdrant/bm25",
+      "rerank_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+      "chunk_max_words": 300,
+      "chunk_overlap_words": 50,
+      "chunk_min_words": 40,
+      "retrieval_mode": "hybrid",
+      "use_reranker": true,
+      "candidates_k": 15,
+      "rerank_top_n": 5,
+      "min_rerank_score": -7.0,
+      "rerank_margin": 5.0,
+      "ollama_url": "http://127.0.0.1:11434",
+      "llm_model": "llama3.2:3b",
+      "llm_temperature": 0.1,
+      "llm_num_ctx": 4096,
+      "llm_timeout_s": 300.0,
+      "conversation_max_turns": 20,
+      "conversation_ttl_s": 3600.0,
+      "multi_query_followups": true,
+      "multi_query_k": 10,
+      "guardrails_enabled": true,
+      "guardrails_llm_classifier": true,
+      "allowed_email_domains": [
+        "gitlab.com"
+      ],
+      "audit_log_path": ".\\data\\audit.log"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{"a": "How much paid time off can I take?", "b": "What is the PTO allowance?", "same": true}
+{"a": "How much paid time off can I take?", "b": "How many vacation days do I get?", "same": true}
+{"a": "How much paid time off can I take?", "b": "how much PTO am I allowed to take", "same": true}
+{"a": "What is the process for reporting a security incident?", "b": "How do I report a security incident?", "same": true}
+{"a": "What is the process for reporting a security incident?", "b": "What should I do to report a security breach?", "same": true}
+{"a": "Who approves expense reports?", "b": "Who needs to approve my expense report?", "same": true}
+{"a": "Who approves expense reports?", "b": "Who signs off on expense reports?", "same": true}
+{"a": "How are equity grants refreshed?", "b": "How do equity refresh grants work?", "same": true}
+{"a": "What is the parental leave policy?", "b": "How much parental leave do we get?", "same": true}
+{"a": "How do I file a whistleblower report?", "b": "How can I report wrongdoing as a whistleblower?", "same": true}
+{"a": "What is the meal limit when traveling?", "b": "How much can I spend on meals during business travel?", "same": true}
+{"a": "How do I request a laptop?", "b": "What is the process to get a new laptop?", "same": true}
+{"a": "What is the data classification policy?", "b": "How is data classified at the company?", "same": true}
+{"a": "How do I take sick leave?", "b": "What do I do when I am sick and can't work?", "same": true}
+{"a": "What are the rules for accepting gifts from vendors?", "b": "Can I accept gifts from suppliers?", "same": true}
+{"a": "How does the referral bonus work?", "b": "What is the employee referral bonus?", "same": true}
+{"a": "How do I change my bank details for payroll?", "b": "How can I update the bank account my salary is paid into?", "same": true}
+{"a": "What is the on-call compensation?", "b": "How am I paid for being on call?", "same": true}
+{"a": "How do I get reimbursed for a home office setup?", "b": "Can I expense home office equipment?", "same": true}
+{"a": "What is the code of business conduct?", "b": "Where can I find the code of conduct?", "same": true}
+{"a": "How do I enroll in the 401k plan?", "b": "How can I sign up for the 401(k)?", "same": true}
+{"a": "What is the password policy?", "b": "What are the password requirements?", "same": true}
+{"a": "How long do I have to submit expenses?", "b": "What is the deadline for submitting expense reports?", "same": true}
+{"a": "How do I report a lost laptop?", "b": "What should I do if my laptop is stolen?", "same": true}
+{"a": "What is the learning and development budget?", "b": "How much can I spend on training and courses?", "same": true}
+{"a": "How much paid time off can I take?", "b": "How much paid time off can interns take?", "same": false}
+{"a": "How much paid time off can I take?", "b": "How much unpaid time off can I take?", "same": false}
+{"a": "What is the parental leave policy?", "b": "What is the bereavement leave policy?", "same": false}
+{"a": "What is the parental leave policy in the US?", "b": "What is the parental leave policy in the UK?", "same": false}
+{"a": "Who approves expense reports?", "b": "Who approves purchase orders?", "same": false}
+{"a": "Who approves expense reports over $5,000?", "b": "Who approves expense reports under $500?", "same": false}
+{"a": "How do I report a security incident?", "b": "How do I report a harassment incident?", "same": false}
+{"a": "What is the meal limit when traveling?", "b": "What is the hotel limit when traveling?", "same": false}
+{"a": "What is the meal limit when traveling in the US?", "b": "What is the meal limit when traveling in Europe?", "same": false}
+{"a": "How are equity grants refreshed?", "b": "How are equity grants taxed?", "same": false}
+{"a": "How do I request a laptop?", "b": "How do I return a laptop?", "same": false}
+{"a": "How do I take sick leave?", "b": "How do I take jury duty leave?", "same": false}
+{"a": "Can I accept gifts from vendors?", "b": "Can I give gifts to customers?", "same": false}
+{"a": "How does the referral bonus work?", "b": "How does the discretionary bonus work?", "same": false}
+{"a": "What is the on-call compensation?", "b": "What is the on-call rotation schedule?", "same": false}
+{"a": "How do I enroll in the 401k plan?", "b": "How do I withdraw from the 401k plan?", "same": false}
+{"a": "What is the password policy?", "b": "What is the password manager we use?", "same": false}
+{"a": "How long do I have to submit expenses?", "b": "How long does it take to get reimbursed for expenses?", "same": false}
+{"a": "How do I report a lost laptop?", "b": "How do I report a lost credit card?", "same": false}
+{"a": "What is the learning and development budget?", "b": "What is the team offsite budget?", "same": false}
+{"a": "When is payroll run?", "b": "When are expense reimbursements paid?", "same": false}
+{"a": "Who is the CEO?", "b": "Who is the CFO?", "same": false}
+{"a": "What is the notice period when resigning?", "b": "What is the notice period when terminating an employee?", "same": false}
+{"a": "Is there a probation period for new hires?", "b": "Is there a probation period for promotions?", "same": false}
+{"a": "What is the severity 1 response time?", "b": "What is the severity 3 response time?", "same": false}

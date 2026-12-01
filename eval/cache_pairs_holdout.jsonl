@@ -1,0 +1,20 @@
+{"a": "What are the core working hours?", "b": "Do we have set working hours?", "same": true}
+{"a": "How do I book business travel?", "b": "What tool do I use to book work trips?", "same": true}
+{"a": "What is the policy on working from another country?", "b": "Can I work remotely from abroad?", "same": true}
+{"a": "How do I report a phishing email?", "b": "What should I do with a suspicious phishing email?", "same": true}
+{"a": "How often are performance reviews?", "b": "How frequently do we have performance reviews?", "same": true}
+{"a": "What is the dress code?", "b": "Is there a dress code?", "same": true}
+{"a": "How do I request access to a system?", "b": "What is the process for getting access to an application?", "same": true}
+{"a": "What does the company do for mental health support?", "b": "What mental health benefits are available?", "same": true}
+{"a": "Can I use my personal phone for work?", "b": "Is it allowed to use a personal mobile for work?", "same": true}
+{"a": "How do I offboard an employee?", "b": "What are the steps for offboarding a team member?", "same": true}
+{"a": "How do I report a phishing email?", "b": "How do I report a spam email?", "same": false}
+{"a": "What are the core working hours?", "b": "What are the overtime rules?", "same": false}
+{"a": "How do I book business travel?", "b": "How do I cancel business travel?", "same": false}
+{"a": "Can I work remotely from abroad for 2 weeks?", "b": "Can I work remotely from abroad for 6 months?", "same": false}
+{"a": "How often are performance reviews?", "b": "How often are salary reviews?", "same": false}
+{"a": "Can I use my personal phone for work?", "b": "Can I use my work phone for personal use?", "same": false}
+{"a": "How do I offboard an employee?", "b": "How do I onboard an employee?", "same": false}
+{"a": "What is the mileage reimbursement rate in Germany?", "b": "What is the mileage reimbursement rate in Canada?", "same": false}
+{"a": "Do managers get stock options?", "b": "Do contractors get stock options?", "same": false}
+{"a": "What is the maximum laptop budget for engineers?", "b": "What is the minimum laptop spec for engineers?", "same": false}
